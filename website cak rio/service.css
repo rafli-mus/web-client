@@ -1,0 +1,81 @@
+/* ======================================================
+   SERVICE CONTENT ONLY
+   Navbar & Footer pakai styles.css
+====================================================== */
+
+/* WRAPPER */
+.service-content{
+  padding:90px 20px 60px; /* aman dari navbar */
+  background:#f9fafb;
+}
+
+/* JUDUL */
+.service-content h1{
+  font-size:2.2rem;
+  font-weight:700;
+  color:#004d40;
+  margin-bottom:.8rem;
+}
+
+/* DESKRIPSI */
+.service-content p{
+  font-size:1rem;
+  color:#4b5563;
+  line-height:1.7;
+  margin-bottom:1.2rem;
+}
+
+/* GAMBAR */
+.service-content img{
+  border-radius:18px;
+  box-shadow:0 10px 28px rgba(0,0,0,.15);
+  margin-bottom:1.5rem;
+}
+
+/* LIST */
+.service-content ul{
+  list-style:none;
+  padding:0;
+  margin:0 0 1.5rem;
+}
+
+.service-content ul li{
+  position:relative;
+  padding-left:26px;
+  margin-bottom:.7rem;
+  font-size:.95rem;
+  color:#374151;
+}
+
+.service-content ul li::before{
+  content:"✓";
+  position:absolute;
+  left:0;
+  top:0;
+  color:#28a745;
+  font-weight:700;
+}
+
+/* CTA */
+.service-content .btn{
+  background:#28a745;
+  border:none;
+  border-radius:50px;
+  padding:.6rem 1.6rem;
+  font-weight:600;
+}
+
+.service-content .btn:hover{
+  background:#1e7e34;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  .service-content{
+    padding:80px 16px 50px;
+  }
+
+  .service-content h1{
+    font-size:1.9rem;
+  }
+}
